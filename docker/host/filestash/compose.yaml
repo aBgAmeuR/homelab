@@ -3,7 +3,7 @@ name: filestash
 services:
   filestash:
     restart: unless-stopped
-    image: machines/filestash:latest@sha256:e35e58f108d243bd71df44fe10ab0e0a40f61c50e149b6bf3dccfc3e409c3401
+    image: machines/filestash:latest@sha256:179c3bb8b65fdc78808997ef5f500330b8bb024d0cf15aaecb7a9ecf9db1065b
     user: "1000:1000"
     env_file:
       - filestash.env
